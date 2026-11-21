@@ -36,10 +36,27 @@
 }
 
 @media (max-width: 900px) {
-  /* Más separación entre el logo y el nombre MAGNATES */
+  /* Logo del león 100% centrado con más espacio en el panel amarillo */
   .sol-panel-left {
-    gap: 28px;
-    justify-content: center;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-height: 220px !important;
+    padding: 44px 20px 30px !important;
+    gap: 0 !important;
+  }
+
+  .sol-left-brand,
+  .sol-spacer {
+    display: none !important;
+  }
+
+  .sol-lion-wrapper {
+    margin: 0 auto !important;
+    width: clamp(75px, 18vw, 95px) !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
   }
 
   /* Difuminar el paso de amarillo a azul */
@@ -49,7 +66,7 @@
     left: 0;
     right: 0;
     bottom: -1px;
-    height: 150px;
+    height: 140px;
     background: linear-gradient(
       to bottom,
       #F2BD56 0%,

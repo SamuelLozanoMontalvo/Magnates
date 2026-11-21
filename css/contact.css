@@ -132,3 +132,29 @@
   transform: translateY(-2px);
   box-shadow: 0 6px 20px rgba(242, 189, 86, 0.45);
 }
+
+/* Habeas Data & Privacy Consent */
+.f-privacy-consent {
+  margin: 16px 0 20px;
+}
+
+.f-checkbox-lbl {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-family: var(--sans);
+  font-size: 12px;
+  line-height: 1.5;
+  color: #64748b;
+  cursor: pointer;
+  user-select: none;
+}
+
+.f-checkbox-lbl input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  margin-top: 2px;
+  accent-color: #2E4BA5;
+  cursor: pointer;
+  flex-shrink: 0;
+}

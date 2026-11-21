@@ -19,12 +19,41 @@
     />
     <link rel="canonical" href="https://www.magnates.site/" />
 
+    <!-- Open Graph / Facebook / WhatsApp / LinkedIn -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.magnates.site/" />
+    <meta property="og:title" content="MAGNATES — Agencia de Marketing Digital en Cartagena" />
+    <meta
+      property="og:description"
+      content="Diseño web de alta conversión, Meta Ads, SEO local, branding y automatización. Hacemos crecer tu facturación con datos reales y retorno medible."
+    />
+    <meta property="og:image" content="https://www.magnates.site/img/og-image.png" />
+    <meta property="og:image:secure_url" content="https://www.magnates.site/img/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="MAGNATES — Agencia de Marketing Digital 360" />
+    <meta property="og:locale" content="es_CO" />
+    <meta property="og:site_name" content="MAGNATES" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://www.magnates.site/" />
+    <meta name="twitter:title" content="MAGNATES — Agencia de Marketing Digital en Cartagena" />
+    <meta
+      name="twitter:description"
+      content="Diseño web de alta conversión, Meta Ads, SEO local, branding y automatización. Hacemos crecer tu facturación con datos reales y retorno medible."
+    />
+    <meta name="twitter:image" content="https://www.magnates.site/img/og-image.png" />
+
     <!-- Schema.org Structured Data -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "MarketingAgency",
         "name": "MAGNATES",
+        "url": "https://www.magnates.site/",
+        "telephone": "+573010065721",
         "description": "Agencia de marketing digital 360 en Cartagena de Indias con alcance en Colombia e internacional",
         "areaServed": [
           "Cartagena, Bolívar, Colombia",
@@ -36,14 +65,68 @@
           "addressLocality": "Cartagena",
           "addressRegion": "Bolívar",
           "addressCountry": "CO"
-        },  
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Servicios de Marketing Digital y Desarrollo Web",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Páginas web que venden",
+                "description": "Diseño y desarrollo de sitios web, landing pages y tiendas online optimizadas para conversión, WhatsApp y Pixel."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Gestión de redes y creación de contenido",
+                "description": "Planificación y administración de redes sociales con posts, carruseles, reels y videos enfocados en engagement y ventas."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Publicidad digital (Meta Ads)",
+                "description": "Campañas de pauta publicitaria en Facebook e Instagram Ads con segmentación estratégica y retargeting."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Impresos y piezas físicas",
+                "description": "Todo tipo de impresión y material de marca: banners, pendones, volantes, tarjetas de presentación, piezas BTL y vallas."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Estrategia y posicionamiento de marca",
+                "description": "Plan estratégico de marca, propuesta de valor, manual de identidad y diferenciación en el mercado."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Automatización",
+                "description": "Automatización de respuestas en WhatsApp y redes sociales, seguimiento a prospectos y captación de clientes 24/7."
+              }
+            }
+          ]
+        },
         "makesOffer": [
-          "Meta Ads",
-          "Diseño web",
-          "SEO local",
-          "Community manager",
-          "Branding",
-          "Email marketing"
+          "Páginas web que venden",
+          "Gestión de redes y creación de contenido",
+          "Publicidad digital (Meta Ads)",
+          "Impresos y piezas físicas",
+          "Estrategia y posicionamiento de marca",
+          "Automatización"
         ]
       }
     </script>
@@ -187,45 +270,225 @@
           />
         </div>
 
-        <div style="height: 20px"></div>
+        <div class="sol-spacer" style="height: 20px"></div>
       </div>
 
-      <!-- Right Blue Panel with Pillars -->
+      <!-- Right Blue Panel with Interactive Services Selector -->
       <div class="sol-panel-right">
-        <div class="sol-header">
-          <h2 class="sol-title">
-            AQUÍ ES DONDE<br />
-            ENTRAMOS <span class="hl-gold">NOSOTROS</span>
-          </h2>
-          <p class="sol-desc">
-            en magnates construimos un ecosistema de marketing 360° diseñado
-            para una sola cosa: hacer crecer tu facturación con datos reales y
-            retorno medible.
-          </p>
-        </div>
+        <div class="services-container">
+          <!-- Section Header -->
+          <div class="sol-header">
+            <h2 class="sol-title">
+              AQUÍ ES DONDE<br />
+              ENTRAMOS <span class="hl-gold">NOSOTROS</span>
+            </h2>
+            <p class="sol-desc">
+              En magnates construimos un ecosistema de marketing 360° diseñado para una sola cosa: hacer crecer tu facturación con datos reales y retorno medible.
+            </p>
+          </div>
 
-        <div class="sol-pillars">
-          <div class="sol-pillar">
-            <h3>ESTRATEGIA &amp; META ADS</h3>
-            <p>
-              segmentación quirúrgica en cartagena, colombia y audiencias
-              internacionales para convertir desconocidos en compradores
-              recurrentes.
-            </p>
+          <div class="services-grid" id="servicesGrid">
+            <!-- 01 · Conversión web (Preseleccionado por defecto) -->
+            <article class="service-card is-selected" data-service-id="01" tabindex="0" role="button" aria-pressed="true">
+              <div class="sc-header">
+                <span class="sc-tag">01 · Conversión web</span>
+                <span class="sc-status-badge">Seleccionado</span>
+              </div>
+              <h3 class="sc-title">Páginas web que venden</h3>
+              <p class="sc-desc">Diseñamos y desarrollamos tu sitio para que genere confianza y convierta visitas en contactos.</p>
+              <div class="sc-subtext">Landing pages · Tiendas · WhatsApp &amp; Pixel</div>
+              <div class="sc-footer">
+                <button type="button" class="sc-scope-btn" data-scope-id="01" aria-label="Ver alcance de Páginas web que venden">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="4" y1="21" x2="4" y2="14"></line>
+                    <line x1="4" y1="10" x2="4" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="12"></line>
+                    <line x1="12" y1="8" x2="12" y2="3"></line>
+                    <line x1="20" y1="21" x2="20" y2="16"></line>
+                    <line x1="20" y1="12" x2="20" y2="3"></line>
+                    <line x1="1" y1="14" x2="7" y2="14"></line>
+                    <line x1="9" y1="8" x2="15" y2="8"></line>
+                    <line x1="17" y1="16" x2="23" y2="16"></line>
+                  </svg>
+                  <span>Ver alcance</span>
+                </button>
+                <button type="button" class="sc-toggle-btn" aria-label="Quitar Páginas web que venden">
+                  <span class="sc-btn-check" aria-hidden="true">✓</span>
+                  <span class="sc-btn-label">Incluido</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- 02 · Atención y comunidad -->
+            <article class="service-card" data-service-id="02" tabindex="0" role="button" aria-pressed="false">
+              <div class="sc-header">
+                <span class="sc-tag">02 · Atención y comunidad</span>
+                <span class="sc-status-badge">Seleccionado</span>
+              </div>
+              <h3 class="sc-title">Gestión de redes y creación de contenido</h3>
+              <p class="sc-desc">Planificamos y administramos tus redes con posts, carruseles, reels y videos hechos para captar atención y llevar a la acción.</p>
+              <div class="sc-subtext">Posts · Carruseles · Reels · Videos</div>
+              <div class="sc-footer">
+                <button type="button" class="sc-scope-btn" data-scope-id="02" aria-label="Ver alcance de Gestión de redes y creación de contenido">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="4" y1="21" x2="4" y2="14"></line>
+                    <line x1="4" y1="10" x2="4" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="12"></line>
+                    <line x1="12" y1="8" x2="12" y2="3"></line>
+                    <line x1="20" y1="21" x2="20" y2="16"></line>
+                    <line x1="20" y1="12" x2="20" y2="3"></line>
+                    <line x1="1" y1="14" x2="7" y2="14"></line>
+                    <line x1="9" y1="8" x2="15" y2="8"></line>
+                    <line x1="17" y1="16" x2="23" y2="16"></line>
+                  </svg>
+                  <span>Ver alcance</span>
+                </button>
+                <button type="button" class="sc-toggle-btn" aria-label="Incluir Gestión de redes y creación de contenido">
+                  <span class="sc-btn-check" aria-hidden="true">+</span>
+                  <span class="sc-btn-label">Incluir</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- 03 · Tráfico y clientes -->
+            <article class="service-card" data-service-id="03" tabindex="0" role="button" aria-pressed="false">
+              <div class="sc-header">
+                <span class="sc-tag">03 · Tráfico y clientes</span>
+                <span class="sc-status-badge">Seleccionado</span>
+              </div>
+              <h3 class="sc-title">Publicidad digital (Meta Ads)</h3>
+              <p class="sc-desc">Campañas pensadas para llegar a la gente correcta y traer clientes, no solo likes.</p>
+              <div class="sc-subtext">Segmentación · Creativos · Retargeting</div>
+              <div class="sc-footer">
+                <button type="button" class="sc-scope-btn" data-scope-id="03" aria-label="Ver alcance de Publicidad digital (Meta Ads)">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="4" y1="21" x2="4" y2="14"></line>
+                    <line x1="4" y1="10" x2="4" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="12"></line>
+                    <line x1="12" y1="8" x2="12" y2="3"></line>
+                    <line x1="20" y1="21" x2="20" y2="16"></line>
+                    <line x1="20" y1="12" x2="20" y2="3"></line>
+                    <line x1="1" y1="14" x2="7" y2="14"></line>
+                    <line x1="9" y1="8" x2="15" y2="8"></line>
+                    <line x1="17" y1="16" x2="23" y2="16"></line>
+                  </svg>
+                  <span>Ver alcance</span>
+                </button>
+                <button type="button" class="sc-toggle-btn" aria-label="Incluir Publicidad digital (Meta Ads)">
+                  <span class="sc-btn-check" aria-hidden="true">+</span>
+                  <span class="sc-btn-label">Incluir</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- 04 · Presencia física -->
+            <article class="service-card" data-service-id="04" tabindex="0" role="button" aria-pressed="false">
+              <div class="sc-header">
+                <span class="sc-tag">04 · Presencia física</span>
+                <span class="sc-status-badge">Seleccionado</span>
+              </div>
+              <h3 class="sc-title">Impresos y piezas físicas</h3>
+              <p class="sc-desc">Todo tipo de impresión y material de marca: banners, pendones, volantes, tarjetas, piezas BTL, vallas y más.</p>
+              <div class="sc-subtext">Banners · Pendones · Volantes · Tarjetas · BTL · Vallas</div>
+              <div class="sc-footer">
+                <button type="button" class="sc-scope-btn" data-scope-id="04" aria-label="Ver alcance de Impresos y piezas físicas">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="4" y1="21" x2="4" y2="14"></line>
+                    <line x1="4" y1="10" x2="4" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="12"></line>
+                    <line x1="12" y1="8" x2="12" y2="3"></line>
+                    <line x1="20" y1="21" x2="20" y2="16"></line>
+                    <line x1="20" y1="12" x2="20" y2="3"></line>
+                    <line x1="1" y1="14" x2="7" y2="14"></line>
+                    <line x1="9" y1="8" x2="15" y2="8"></line>
+                    <line x1="17" y1="16" x2="23" y2="16"></line>
+                  </svg>
+                  <span>Ver alcance</span>
+                </button>
+                <button type="button" class="sc-toggle-btn" aria-label="Incluir Impresos y piezas físicas">
+                  <span class="sc-btn-check" aria-hidden="true">+</span>
+                  <span class="sc-btn-label">Incluir</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- 05 · Identidad y plan -->
+            <article class="service-card" data-service-id="05" tabindex="0" role="button" aria-pressed="false">
+              <div class="sc-header">
+                <span class="sc-tag">05 · Identidad y plan</span>
+                <span class="sc-status-badge">Seleccionado</span>
+              </div>
+              <h3 class="sc-title">Estrategia y posicionamiento de marca</h3>
+              <p class="sc-desc">Un plan claro y una identidad fuerte para que tu negocio se recuerde y se diferencie.</p>
+              <div class="sc-subtext">Propuesta de valor · Identidad · Diferenciación</div>
+              <div class="sc-footer">
+                <button type="button" class="sc-scope-btn" data-scope-id="05" aria-label="Ver alcance de Estrategia y posicionamiento de marca">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="4" y1="21" x2="4" y2="14"></line>
+                    <line x1="4" y1="10" x2="4" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="12"></line>
+                    <line x1="12" y1="8" x2="12" y2="3"></line>
+                    <line x1="20" y1="21" x2="20" y2="16"></line>
+                    <line x1="20" y1="12" x2="20" y2="3"></line>
+                    <line x1="1" y1="14" x2="7" y2="14"></line>
+                    <line x1="9" y1="8" x2="15" y2="8"></line>
+                    <line x1="17" y1="16" x2="23" y2="16"></line>
+                  </svg>
+                  <span>Ver alcance</span>
+                </button>
+                <button type="button" class="sc-toggle-btn" aria-label="Incluir Estrategia y posicionamiento de marca">
+                  <span class="sc-btn-check" aria-hidden="true">+</span>
+                  <span class="sc-btn-label">Incluir</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- 06 · Procesos y cierre -->
+            <article class="service-card" data-service-id="06" tabindex="0" role="button" aria-pressed="false">
+              <div class="sc-header">
+                <span class="sc-tag">06 · Procesos y cierre</span>
+                <span class="sc-status-badge">Seleccionado</span>
+              </div>
+              <h3 class="sc-title">Automatización</h3>
+              <p class="sc-desc">Automatizamos tus procesos (respuestas, seguimiento de clientes, captación de contactos) para que vendas más con menos trabajo manual.</p>
+              <div class="sc-subtext">Respuestas · Seguimiento · Captación de contactos</div>
+              <div class="sc-footer">
+                <button type="button" class="sc-scope-btn" data-scope-id="06" aria-label="Ver alcance de Automatización">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="4" y1="21" x2="4" y2="14"></line>
+                    <line x1="4" y1="10" x2="4" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="12"></line>
+                    <line x1="12" y1="8" x2="12" y2="3"></line>
+                    <line x1="20" y1="21" x2="20" y2="16"></line>
+                    <line x1="20" y1="12" x2="20" y2="3"></line>
+                    <line x1="1" y1="14" x2="7" y2="14"></line>
+                    <line x1="9" y1="8" x2="15" y2="8"></line>
+                    <line x1="17" y1="16" x2="23" y2="16"></line>
+                  </svg>
+                  <span>Ver alcance</span>
+                </button>
+                <button type="button" class="sc-toggle-btn" aria-label="Incluir Automatización">
+                  <span class="sc-btn-check" aria-hidden="true">+</span>
+                  <span class="sc-btn-label">Incluir</span>
+                </button>
+              </div>
+            </article>
           </div>
-          <div class="sol-pillar">
-            <h3>WEB &amp; TIENDAS DE ALTA CONVERSIÓN</h3>
-            <p>
-              sitios ultra veloces en shopify y wordpress creados
-              específicamente para vender.
-            </p>
-          </div>
-          <div class="sol-pillar">
-            <h3>SEO &amp; POSICIONAMIENTO GLOBAL</h3>
-            <p>
-              aparece de primero cuando clientes locales, viajeros y mercados
-              internacionales busquen tus soluciones.
-            </p>
+
+          <!-- Bottom Summary Bar & Direct WhatsApp Request -->
+          <div class="services-bar">
+            <div class="services-bar-info">
+              <span class="services-bar-count" id="servicesCount">1/6</span>
+              <span class="services-bar-label" id="servicesLabel">Plan seleccionado:</span>
+              <span class="services-bar-names" id="servicesNames">Páginas web que venden</span>
+            </div>
+            <a href="https://wa.me/573010065721?text=Hola,%20me%20interesa%20recibir%20una%20propuesta" class="services-cta" id="servicesCta" target="_blank" rel="noopener noreferrer">
+              <span id="servicesCtaText">Solicitar propuesta (1)</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
           </div>
         </div>
       </div>
@@ -515,12 +778,15 @@
 
       <div class="cat-grid">
         <article class="cat-card">
-          <span class="cat-icon"
-            ><svg viewBox="0 0 24 24">
-              <path
-                d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6M9 10h.01M15 10h.01"
-              /></svg
-          ></span>
+          <div class="cat-card-top">
+            <span class="cat-icon"
+              ><svg viewBox="0 0 24 24">
+                <path
+                  d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6M9 10h.01M15 10h.01"
+                /></svg
+            ></span>
+            <span class="cat-metric">+340% reservas directas</span>
+          </div>
           <h3>TURISMO &amp; HOTELES</h3>
           <p>
             reservas directas y ocupación alta con campañas dirigidas a viajeros
@@ -529,61 +795,80 @@
         </article>
 
         <article class="cat-card">
-          <span class="cat-icon"
-            ><svg viewBox="0 0 24 24">
-              <path
-                d="M7 2v20M4 2v6a3 3 0 006 0V2M17 2c-1.7 0-3 2.2-3 5s1.3 4 3 4v11"
-              /></svg
-          ></span>
+          <div class="cat-card-top">
+            <span class="cat-icon"
+              ><svg viewBox="0 0 24 24">
+                <path
+                  d="M7 2v20M4 2v6a3 3 0 006 0V2M17 2c-1.7 0-3 2.2-3 5s1.3 4 3 4v11"
+                /></svg
+            ></span>
+            <span class="cat-metric">+85% flujo y pedidos</span>
+          </div>
           <h3>GASTRONOMÍA &amp; BARES</h3>
           <p>
             mesas llenas con contenido apetitoso, pauta local y presencia
             destacada en google maps.
           </p>
         </article>
+
         <article class="cat-card">
-          <span class="cat-icon"
-            ><svg viewBox="0 0 24 24">
-              <path d="M3 11l9-7 9 7M5 9.5V20h14V9.5M10 20v-5h4v5" /></svg
-          ></span>
+          <div class="cat-card-top">
+            <span class="cat-icon"
+              ><svg viewBox="0 0 24 24">
+                <path d="M3 11l9-7 9 7M5 9.5V20h14V9.5M10 20v-5h4v5" /></svg
+            ></span>
+            <span class="cat-metric">Leads en &lt; 48h</span>
+          </div>
           <h3>INMOBILIARIA &amp; REAL ESTATE</h3>
           <p>
             leads calificados de compradores e inversionistas locales y
             extranjeros para tus proyectos.
           </p>
         </article>
+
         <article class="cat-card">
-          <span class="cat-icon"
-            ><svg viewBox="0 0 24 24">
-              <rect x="3" y="7" width="18" height="13" rx="2" />
-              <path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2M3 13h18" /></svg
-          ></span>
+          <div class="cat-card-top">
+            <span class="cat-icon"
+              ><svg viewBox="0 0 24 24">
+                <rect x="3" y="7" width="18" height="13" rx="2" />
+                <path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2M3 13h18" /></svg
+            ></span>
+            <span class="cat-metric">+120% cierres B2B</span>
+          </div>
           <h3>EMPRESAS &amp; PROFESIONALES</h3>
           <p>
             autoridad de marca y captación constante de clientes para servicios
             B2B y profesionales.
           </p>
         </article>
+
         <article class="cat-card">
-          <span class="cat-icon"
-            ><svg viewBox="0 0 24 24">
-              <path
-                d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0"
-              /></svg
-          ></span>
+          <div class="cat-card-top">
+            <span class="cat-icon"
+              ><svg viewBox="0 0 24 24">
+                <path
+                  d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0"
+                /></svg
+            ></span>
+            <span class="cat-metric">ROAS 4.8x promedio</span>
+          </div>
           <h3>E-COMMERCE &amp; TIENDAS</h3>
           <p>
             tiendas shopify optimizadas y campañas de catálogo que convierten
             visitas en ventas diarias.
           </p>
         </article>
+
         <article class="cat-card">
-          <span class="cat-icon"
-            ><svg viewBox="0 0 24 24">
-              <path
-                d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 00-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 000-7.8z"
-              /></svg
-          ></span>
+          <div class="cat-card-top">
+            <span class="cat-icon"
+              ><svg viewBox="0 0 24 24">
+                <path
+                  d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 00-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 000-7.8z"
+                /></svg
+            ></span>
+            <span class="cat-metric">Agenda 90%+ llena</span>
+          </div>
           <h3>SALUD &amp; BIENESTAR</h3>
           <p>
             agenda llena para clínicas, spas y centros estéticos con estrategias
@@ -670,6 +955,13 @@
               ></textarea>
             </div>
 
+            <div class="f-privacy-consent">
+              <label class="f-checkbox-lbl" for="habeas_data">
+                <input type="checkbox" id="habeas_data" name="habeas_data" required checked />
+                <span>Al enviar este formulario aceptas el tratamiento de tus datos personales conforme a nuestra Política de Privacidad y la Ley 1581 de 2012.</span>
+              </label>
+            </div>
+
             <button class="f-submit" type="submit">QUIERO MI PROPUESTA</button>
           </form>
         </div>
@@ -722,7 +1014,7 @@
             TIKTOK
           </a>
           <a
-            href="https://facebook.com"
+            href="https://www.facebook.com/profile.php?id=61596716577633"
             target="_blank"
             rel="noopener noreferrer"
             class="social-link"
@@ -734,7 +1026,12 @@
             </svg>
             FACEBOOK
           </a>
-          <a href="mailto:contacto@magnates.site" class="social-link">
+          <a
+            href="mailto:contacto@magnates.site?subject=Propuesta%20de%20Marketing%20Digital%20-%20Magnates"
+            class="social-link"
+            title="Enviar correo a contacto@magnates.site"
+            aria-label="Enviar correo a contacto@magnates.site"
+          >
             <svg viewBox="0 0 24 24">
               <path
                 d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
@@ -755,8 +1052,26 @@
       </div>
     </footer>
 
+    <!-- Modal: Ver Alcance de Servicios -->
+    <div class="scope-modal" id="scopeModal" aria-hidden="true" role="dialog" aria-modal="true">
+      <div class="scope-modal-backdrop" id="scopeModalBackdrop"></div>
+      <div class="scope-modal-card">
+        <button type="button" class="scope-modal-close" id="scopeModalClose" aria-label="Cerrar ventana de alcance">&times;</button>
+        <div class="scope-modal-tag" id="scopeModalTag">01 · Conversión web</div>
+        <h3 class="scope-modal-title" id="scopeModalTitle">Páginas web que venden</h3>
+        <p class="scope-modal-desc" id="scopeModalDesc">Diseñamos y desarrollamos tu sitio para que genere confianza y convierta visitas en contactos.</p>
+        <div class="scope-modal-divider"></div>
+        <h4 class="scope-modal-subtitle">¿Qué incluye este alcance?</h4>
+        <ul class="scope-modal-list" id="scopeModalList"></ul>
+        <div class="scope-modal-actions">
+          <button type="button" class="scope-modal-toggle-btn" id="scopeModalToggleBtn">+ Incluir en mi propuesta</button>
+        </div>
+      </div>
+    </div>
+
     <!-- Standalone Script Bundle -->
     <script src="js/magnates.standalone.js?v=4.0"></script>
+    <script src="js/services-selector.js?v=1.0"></script>
     <script src="js/hero-shader.js?v=5.0"></script>
     <script src="js/animations.js?v=1.0"></script>
 

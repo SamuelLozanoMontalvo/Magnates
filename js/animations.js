@@ -77,7 +77,7 @@
 
     // Tarjetas / grupos escalonados
     add(".prob-card", { stagger: 0.09 });
-    add(".sol-pillar", { stagger: 0.1 });
+    add(".sol-pillar, .service-card", { stagger: 0.08 });
     add(".cat-card", { stagger: 0.08, mod: 3 });
     add(".tech-item", { stagger: 0.06 });
     add(".contact-card", { delay: 0.1 });

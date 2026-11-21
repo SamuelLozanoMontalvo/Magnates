@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://magnates.agency/sitemap.xml
+Sitemap: https://www.magnates.site/sitemap.xml
