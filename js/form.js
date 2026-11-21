@@ -55,7 +55,7 @@ export function initContactForm(formId, tagsContainerId, tags) {
       }
 
       const waText = encodeURIComponent(`¡Hola Magnates! Acabo de enviar mi proyecto desde la web:\n\n• Nombre: ${nombre}\n• Email: ${email}\n• WhatsApp: ${tel}\n• Servicios: ${servicios}\n• Detalles: ${mensaje}`);
-      const waUrl = `https://wa.me/573046059708?text=${waText}`;
+      const waUrl = `https://wa.me/573010065721?text=${waText}`;
 
       successNotice.innerHTML = `
         <b style="color:#25D366;display:block;margin-bottom:4px">✓ Solicitud recibida</b>
