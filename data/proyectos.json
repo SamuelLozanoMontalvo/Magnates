@@ -1,0 +1,54 @@
+[
+  {
+    "categoria": "Desarrollo web",
+    "proyectos": [
+      {
+        "nombre": "Dgonzalez Eventos",
+        "url": "dgonzalezeventos.com",
+        "portada": "img/proyectos/dgonzalez.png"
+      },
+      {
+        "nombre": "Marina Jimenez",
+        "url": "Diseño",
+        "portada": "img/proyectos/travelPlanner.png"
+      },
+      {
+        "nombre": "Shabbo",
+        "url": "Shabbo.co",
+        "portada": "img/proyectos/Shabbo.jpg"
+      },
+      {
+        "nombre": "El mundo de las carpas",
+        "url": "elmundodelascarpas.com.co",
+        "portada": "img/proyectos/Elmundodelascarpas.jpg"
+      },
+      {
+        "nombre": "Baolah Reservado",
+        "url": "maquetavirtual.vercel.app",
+        "portada": "img/proyectos/Baolah.png"
+      }
+    ]
+  },
+
+  {
+    "nombre": "Piezas gráficas",
+    "url": "Diseño",
+    "categoria": "Piezas gráficas",
+    "galeria": [
+      "img/piezas graficas/Group 3.png",
+      "img/piezas graficas/Instagram post - 6.png",
+      "img/piezas graficas/Instagram post - 7.png",
+      "img/piezas graficas/Instagram post - 8.png",
+      "img/piezas graficas/Instagram post - 9.png",
+      "img/piezas graficas/Instagram post - 10.png",
+      "img/piezas graficas/Instagram post - 11.png",
+      "img/piezas graficas/Instagram post - 12.png",
+      "img/piezas graficas/Instagram post - 13.png",
+      "img/piezas graficas/Instagram post - 14.png",
+      "img/piezas graficas/Instagram post - 25.png",
+      "img/piezas graficas/Instagram post - 26.jpg",
+      "img/piezas graficas/Instagram post - 27.png",
+      "img/piezas graficas/Instagram story - 1.png"
+    ]
+  }
+]
