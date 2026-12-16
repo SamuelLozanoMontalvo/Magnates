@@ -7,7 +7,7 @@
   --paper-2: #e6e0d2;
   --lamp: 255, 190, 115;
 
-  --pw: min(36vw, 54vh); /* ancho de una página */
+  --pw: min(136vw, 54vh); /* ancho de una página */
   --ph: calc(var(--pw) * 1.3); /* alto de una página  */
 
   --flip-time: 1.1s;
@@ -82,6 +82,10 @@ button {
   place-items: center;
   overflow: hidden;
 }
+
+#js{
+  width: 70%;
+}
 .logo-mark img {
   width: 100%;
   height: 100%;
@@ -94,6 +98,30 @@ button {
   display: flex;
   gap: 10px;
   align-items: center;
+}
+.btn-home {
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(6px);
+  transition:
+    transform var(--t-fast),
+    background var(--t-fast);
+}
+.btn-home:hover {
+  background: rgba(255, 255, 255, 0.16);
+  transform: translateY(-3px);
+}
+@media (max-width: 760px) {
+  .btn-home {
+    padding: 9px 12px;
+    font-size: 0.78rem;
+  }
 }
 .btn-touch {
   background: #fff;
@@ -615,6 +643,19 @@ body[data-state="flipping"] .pager {
   flex-direction: column;
   gap: 6cqw;
 }
+.page-logo {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+.page-logo img {
+  width: 90cqw;
+  height: auto;
+  max-height: 90cqw;
+  object-fit: contain;
+  opacity: 0.9;
+}
 .contents .brand {
   display: flex;
   align-items: center;
@@ -787,6 +828,74 @@ body[data-state="flipping"] .pager {
 }
 
 /* Lightbox */
+/* Separadores (accesos rápidos) */
+.tabs {
+  position: absolute;
+  top: 6%;
+  left: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(-14px);
+  transition:
+    opacity 0.4s ease,
+    transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
+  z-index: 30;
+}
+.book.ready .tabs {
+  opacity: 1;
+  pointer-events: auto;
+  transform: none;
+}
+.tab {
+  writing-mode: vertical-rl;
+  padding: 14px 7px;
+  min-height: 92px;
+  font-family: "Outfit", sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #fff;
+  border-radius: 0 8px 8px 0;
+  box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.45);
+  filter: brightness(0.85);
+  transform: translateX(-6px);
+  transition:
+    transform 0.25s ease,
+    filter 0.25s ease;
+}
+.tab-1 {
+  background: #2f6fb5;
+}
+.tab-2 {
+  background: #c9572e;
+}
+.tab-3 {
+  background: #3f8f6b;
+}
+.tab:hover:not(:disabled),
+.tab.active {
+  transform: translateX(2px);
+  filter: brightness(1.1);
+}
+.tab:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+@media (max-width: 760px) {
+  .tabs {
+    gap: 6px;
+  }
+  .tab {
+    padding: 10px 5px;
+    min-height: 74px;
+    font-size: 0.62rem;
+  }
+}
+
 .lightbox {
   position: fixed;
   inset: 0;
@@ -1129,8 +1238,12 @@ body[data-state="flipping"] .pager {
 
 /* ---------- Responsive: una sola página ---------- */
 @media (max-width: 760px) {
-  :root {
-    --pw: min(86vw, 60vh);
+   :root {
+    --pw: min(75vw, 38vh);
+    --ph: calc(var(--pw) * 1.3);
+  }
+  #js{
+    width: 70%;
   }
   .site-header {
     padding: 6px 14px;
@@ -1154,7 +1267,7 @@ body[data-state="flipping"] .pager {
     font-size: 0.75rem;
   }
   .hero {
-    top: clamp(96px, 17vh, 150px);
+    top: 8rem;
     left: 0;
     right: 0;
     width: auto;
@@ -1163,11 +1276,11 @@ body[data-state="flipping"] .pager {
     text-align: center;
   }
   .hero h1 {
-    font-size: clamp(1.25rem, 6.2vw, 1.9rem);
+    font-size: 33px;
   }
   .hero p {
     margin-top: 0.7rem;
-    font-size: clamp(0.78rem, 3.5vw, 0.95rem);
+    font-size: 12px;
     max-width: 34ch;
     margin-inline: auto;
   }
@@ -1179,22 +1292,24 @@ body[data-state="flipping"] .pager {
     pointer-events: auto;
   }
   .stage {
-    padding-top: clamp(190px, 30vh, 280px);
-    padding-bottom: 40px;
+    padding-top: 9rem;
   }
   .p-plant {
-    transform-origin: left bottom;
-    scale: 0.7;
+    display: none;
   }
   .p-cup {
-    scale: 0.7;
-    transform-origin: right top;
+   display: none;
   }
   .p-card {
     display: none;
   }
+  .pager {
+    padding-bottom: 3rem;
+  }
   .book {
     width: var(--pw);
+    position: relative;
+    bottom: 1rem;
   }
   .book.closed {
     transform: none;
@@ -1211,7 +1326,7 @@ body[data-state="flipping"] .pager {
   }
   .p-pencil,
   .p-card {
-    opacity: 0.6;
+    display: none;
   }
   body.has-book .btn-contents {
     display: block;

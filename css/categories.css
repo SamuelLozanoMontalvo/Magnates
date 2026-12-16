@@ -20,7 +20,7 @@
 
 .cat-title {
   font-family: var(--disp);
-  font-size: clamp(32px, 4.4vw, 56px);
+  font-size: clamp(42px, 6vw, 56px);
   font-weight: 900;
   line-height: 1.15;
   color: #0f172a;

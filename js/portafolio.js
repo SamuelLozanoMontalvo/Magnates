@@ -114,7 +114,7 @@ function artCanvas(idx) {
 }
 
 /* ---------- PÁGINAS ---------- */
-const LOGO_SVG = '<img src="img/logo-blaco.png" alt="quillon logo">';
+const LOGO_SVG = '<img id = "js" src="img/logo-negro.png" alt="quillon logo">';
 function makePage(i, anim) {
   const el = document.createElement("div");
   el.className = "pg-inner" + (anim ? " anim" : "");
@@ -138,10 +138,15 @@ function makePage(i, anim) {
   `;
     };
 
-    el.innerHTML = `<div class="contents"><div class="brand"><span class="logo-mark">${LOGO_SVG}</span></div><h2>Contents</h2><div class="cats">${CATEGORIAS.map(sec).join("")}</div></div>`;
+    el.innerHTML = `<div class="contents"><h2>Contents</h2><div class="cats">${CATEGORIAS.map(sec).join("")}</div></div>`;
     return el;
   }
   const d = PAGES[i - 1];
+  if (i === 1 && (!PAGES[0] || PAGES[0].t === "blank")) {
+    // hoja derecha junto al índice: logo centrado
+    el.innerHTML = `<div class="page-logo">${LOGO_SVG}</div>`;
+    return el;
+  }
   if (!d || d.t === "blank") return el; // página en blanco
   const num = String(i).padStart(2, "0");
   if (d.t === "title") {
@@ -262,6 +267,40 @@ function updatePager() {
   $("#count").textContent = single
     ? `${pad(m)} / ${pad(TOTAL_PAGES - 1)}`
     : `${pad(k + 1)} / ${pad(LAST_SPREAD + 1)}`;
+  updateTabs();
+}
+
+/* ---------- Separadores (accesos rápidos) ---------- */
+const tabsEl = document.createElement("nav");
+tabsEl.className = "tabs";
+tabsEl.setAttribute("aria-label", "Accesos rápidos");
+book.append(tabsEl);
+function renderTabs() {
+  tabsEl.replaceChildren(
+    ...CATEGORIAS.map((cat, i) => {
+      const b = document.createElement("button");
+      b.className = "tab tab-" + (i + 1);
+      b.dataset.cat = cat;
+      b.textContent = cat;
+      const pg = CATEGORY_PAGES[cat];
+      if (!pg) {
+        b.disabled = true;
+        b.title = "Próximamente";
+      } else b.addEventListener("click", () => goTo(pg));
+      return b;
+    }),
+  );
+  updateTabs();
+}
+function updateTabs() {
+  const cur = single ? m : 2 * k + 1;
+  let act = null;
+  CATEGORIAS.forEach((c) => {
+    if (CATEGORY_PAGES[c] && CATEGORY_PAGES[c] <= cur) act = c;
+  });
+  tabsEl.querySelectorAll(".tab").forEach((b) =>
+    b.classList.toggle("active", b.dataset.cat === act),
+  );
 }
 function render() {
   if (single) {
@@ -419,11 +458,8 @@ cover.addEventListener("keydown", (e) => {
     openBook();
   }
 });
-$("#edgeR").addEventListener("click", next);
-$("#edgeL").addEventListener("click", prev);
 $("#next").addEventListener("click", next);
 $("#prev").addEventListener("click", prev);
-$("#btnContents").addEventListener("click", openDrawer);
 $("#drawerClose").addEventListener("click", closeDrawer);
 
 
@@ -549,6 +585,7 @@ async function loadProjects() {
   }
 
   recalc();
+  renderTabs();
   artCache.clear();
   setPage(pgR, 1, false);
   updatePager();
