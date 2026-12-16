@@ -425,11 +425,13 @@ $("#next").addEventListener("click", next);
 $("#prev").addEventListener("click", prev);
 $("#btnContents").addEventListener("click", openDrawer);
 $("#drawerClose").addEventListener("click", closeDrawer);
+
+
 document.addEventListener("click", (e) => {
   const b = e.target.closest("[data-page]");
   if (b) goTo(+b.dataset.page);
 });
-document.addEventListener("keydown", (e) => {
+document.addEventListener("click", (e) => {
   if (e.key === "ArrowRight") next();
   else if (e.key === "ArrowLeft") prev();
   else if (e.key === "Escape") closeDrawer();

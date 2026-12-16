@@ -381,6 +381,7 @@ body[data-state="flipping"] .hero {
 .pg-inner {
   position: absolute;
   inset: 0;
+  padding: 1.5rem;
 }
 
 /* Hoja que gira */
@@ -1084,6 +1085,7 @@ body[data-state="flipping"] .pager {
 }
 .drawer-close {
   position: absolute;
+  z-index: 25;
   top: 18px;
   right: 18px;
   font-size: 0.8rem;
@@ -1232,4 +1234,3 @@ body[data-state="flipping"] .pager {
     transition-duration: 0.01ms !important;
   }
 }
-

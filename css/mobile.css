@@ -35,36 +35,69 @@
   }
 }
 
-@media (max-width: 900px) {
-  /* Más separación entre el logo y el nombre MAGNATES */
+@media (max-width: 960px) {
+  /* Logo del león 100% centrado con más espacio en el panel amarillo */
   .sol-panel-left {
-    gap: 28px;
-    justify-content: center;
+    width: 100% !important;
+    max-width: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    min-height: 270px !important;
+    padding: 50px 20px 32px !important;
+    gap: 0 !important;
+    box-sizing: border-box !important;
+    position: relative !important;
   }
 
-  /* Difuminar el paso de amarillo a azul */
+  .sol-left-brand,
+  .sol-spacer {
+    display: none !important;
+  }
+
+  .sol-lion-wrapper {
+    margin: 0 auto !important;
+    width: clamp(80px, 18vw, 100px) !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    position: relative !important;
+    z-index: 2 !important;
+  }
+
+  .sol-lion-wrapper img,
+  .sol-lion-wrapper svg {
+    display: block !important;
+    margin: 0 auto !important;
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  /* Difuminar el paso de amarillo a azul en la parte inferior */
   .sol-panel-left::after {
     content: "";
     position: absolute;
     left: 0;
     right: 0;
     bottom: -1px;
-    height: 150px;
+    height: 100px;
     background: linear-gradient(
       to bottom,
       #F2BD56 0%,
-      #EAB859 12%,
-      #D1AA63 26%,
-      #AD9572 40%,
-      #847D82 54%,
-      #5D6792 68%,
-      #3F559E 82%,
-      #324DA4 92%,
+      #EAB859 15%,
+      #D1AA63 30%,
+      #AD9572 45%,
+      #847D82 60%,
+      #5D6792 75%,
+      #3F559E 88%,
+      #324DA4 95%,
       #2E4BA5 100%
     );
     pointer-events: none;
+    z-index: 1;
   }
-
 }
 
 /* Pilares de solución y bloque de contacto centrados en móvil */
